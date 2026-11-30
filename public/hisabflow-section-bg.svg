@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="850" viewBox="0 0 1100 850" fill="none">
+  <g stroke="#8BAF9A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity=".24">
+    <!-- quiet storefront sketch -->
+    <path d="M730 170h250l-18 74H748l-18-74Z"/>
+    <path d="M748 244v168h214V244M730 170l-26 74M980 170l26 74"/>
+    <path d="M748 244c18 20 36 20 54 0 18 20 36 20 54 0 18 20 36 20 54 0 18 20 36 20 54 0"/>
+    <path d="M775 285h66v127h-66zM864 285h72v52h-72zM864 354h72v58h-72z"/>
+    <path d="M789 303h38M789 319h38M789 335h24"/>
+    <!-- ledger book -->
+    <path d="M90 570c70-35 143-35 213 0v170c-70-35-143-35-213 0V570Z"/>
+    <path d="M303 570c70-35 143-35 213 0v170c-70-35-143-35-213 0V570Z"/>
+    <path d="M303 570v170M120 603h150M120 632h150M120 661h150M333 603h150M333 632h150M333 661h150"/>
+    <!-- rupee coin -->
+    <circle cx="920" cy="620" r="70"/>
+    <circle cx="920" cy="620" r="55"/>
+    <path d="M900 588h42M900 605h42M916 588c30 0 30 34 0 34h-16l40 42"/>
+    <!-- small decorative leaves -->
+    <path d="M620 470c-34-38-32-73 6-104 34 37 32 72-6 104ZM626 462l-2-77"/>
+    <path d="M100 250c30-34 62-38 96-10-30 35-62 38-96 10ZM112 248l68-7"/>
+    <circle cx="640" cy="130" r="7"/><circle cx="665" cy="155" r="4"/><circle cx="590" cy="160" r="5"/>
+  </g>
+</svg>

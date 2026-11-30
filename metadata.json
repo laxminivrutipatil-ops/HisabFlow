@@ -1,0 +1,11 @@
+{
+  "name": "HisabFlow",
+  "description": "Every Word Counts. Every Word Recorded. A voice-first business, khata, inventory, and expense assistant for small shopkeepers in India.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "SERVER_SIDE_SARVAM_AND_GEMINI_AI",
+    "AUTOMATIC_INDIAN_LANGUAGE_SPEECH_RECOGNITION"
+  ]
+}
